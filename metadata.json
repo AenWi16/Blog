@@ -1,0 +1,6 @@
+{
+  "name": "Monokrom Kişisel Blog",
+  "description": "Siyah beyaz monokrom temalı kişisel blog, hakkımda ve sosyal medya hesapları vitrini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
